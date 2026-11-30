@@ -1,0 +1,12 @@
+{
+  "topic": "Skip List Chronos-Search",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-11-30T01:02:15.178826+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "core.swift",
+    "main.swift"
+  ]
+}
