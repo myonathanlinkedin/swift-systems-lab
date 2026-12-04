@@ -1,0 +1,13 @@
+{
+  "topic": "GLI: Graph Learned Index for Dynamic Graph Search",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-04T14:02:52.215330+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "types.swift",
+    "engine.swift",
+    "main.swift"
+  ]
+}
