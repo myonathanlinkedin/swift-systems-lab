@@ -1,0 +1,13 @@
+{
+  "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-05T20:02:37.463823+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "types.swift",
+    "engine.swift",
+    "main.swift"
+  ]
+}
