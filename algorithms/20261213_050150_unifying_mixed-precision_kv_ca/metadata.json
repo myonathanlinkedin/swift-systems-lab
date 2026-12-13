@@ -1,0 +1,12 @@
+{
+  "topic": "Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-13T05:01:50.108329+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "core.swift",
+    "main.swift"
+  ]
+}
