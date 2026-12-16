@@ -1,0 +1,12 @@
+{
+  "topic": "Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-16T08:03:03.641111+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "core.swift",
+    "main.swift"
+  ]
+}
