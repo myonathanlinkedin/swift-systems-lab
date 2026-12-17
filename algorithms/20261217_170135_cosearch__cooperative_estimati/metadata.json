@@ -1,0 +1,13 @@
+{
+  "topic": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-17T17:01:35.125624+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "types.swift",
+    "engine.swift",
+    "main.swift"
+  ]
+}
