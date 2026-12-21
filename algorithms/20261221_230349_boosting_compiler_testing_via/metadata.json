@@ -1,0 +1,13 @@
+{
+  "topic": "Boosting Compiler Testing via Compiler Optimization Exploration",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-21T23:03:49.551730+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "types.swift",
+    "engine.swift",
+    "main.swift"
+  ]
+}
