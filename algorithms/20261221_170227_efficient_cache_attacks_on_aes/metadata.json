@@ -1,0 +1,12 @@
+{
+  "topic": "Efficient Cache Attacks on AES, and Countermeasures",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-21T17:02:27.324013+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "core.swift",
+    "main.swift"
+  ]
+}
