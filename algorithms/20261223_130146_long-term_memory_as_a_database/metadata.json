@@ -1,0 +1,12 @@
+{
+  "topic": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-23T13:01:46.700835+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "core.swift",
+    "main.swift"
+  ]
+}
