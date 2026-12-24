@@ -1,0 +1,13 @@
+{
+  "topic": "LSM HB-Tree: An LSM Tree Augmented With Hierarchical B-Tree for Efficient Range Query",
+  "language": "Swift",
+  "extension": ".swift",
+  "category": "swift",
+  "timestamp_utc": "2026-12-24T14:02:43.784590+00:00",
+  "source_file": "main.swift",
+  "files": [
+    "types.swift",
+    "engine.swift",
+    "main.swift"
+  ]
+}
